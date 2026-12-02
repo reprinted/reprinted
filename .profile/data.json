@@ -1,6 +1,6 @@
 {
- "key": "ffaa4ee5",
- "stars": 13,
+ "key": "d247ddc6",
+ "stars": 14,
  "contributions": 68,
  "repos": 3,
  "followers": 0,
@@ -103,9 +103,13 @@
    {
     "c": 0,
     "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
     "today": true
    },
-   null,
    null,
    null,
    null
@@ -122,7 +126,7 @@
    "url": "https://github.com/reprinted/NOXEL",
    "text": "Windows display utility: resolution, refresh rate, color and presets.",
    "fork": false,
-   "stars": 12,
+   "stars": 13,
    "language": "C#",
    "topics": []
   },
