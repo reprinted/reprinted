@@ -1,5 +1,5 @@
 {
- "key": "cac285ed",
+ "key": "a822b72e",
  "stars": 19,
  "contributions": 93,
  "repos": 3,
@@ -98,9 +98,13 @@
    {
     "c": 1,
     "day": 14,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 15,
     "today": true
    },
-   null,
    null,
    null,
    null,
