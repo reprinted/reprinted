@@ -8,13 +8,6 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me"></picture>
 
-<h2>Portfolio</h2>
-<p>Independent software developer building polished Windows apps, desktop utilities, and tools focused on usability, customization, and performance.</p>
-<p><strong>Featured project: NOXEL</strong></p>
-<p>A Windows display and color-control app with presets, game profiles, monitor tools, and a redesigned interface. Built with C# and .NET, released as free and open-source software.</p>
-<p><a href="https://github.com/reprinted/NOXEL">Source code</a> · <a href="https://github.com/reprinted/NOXEL-Releases/releases/latest">Latest release</a> · <a href="https://github.com/reprinted/NOXEL#screenshots">Screenshots</a></p>
-<p>More desktop software is in development. Project updates and previews are shared on Telegram.</p>
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
