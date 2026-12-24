@@ -12,7 +12,7 @@ Open `index.html` in a browser.
 2. Go to **Settings → Pages**.
 3. Under **Build and deployment**, choose **Deploy from a branch**.
 4. Choose branch **main** and folder **/docs**, then save.
-5. Wait for the Pages deployment to finish. The site should appear at `https://reprinted.github.io/`.
+5. Wait for the Pages deployment to finish. The site should appear at `https://reprinted.github.io/reprinted/`.
 
 If GitHub Pages is unavailable for this profile repository, create a separate public repository named `reprinted.github.io`, copy the contents of this `docs` folder to its root, and enable Pages there.
 
