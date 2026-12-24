@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111018">
+  <meta name="description" content="reprinted builds thoughtful desktop software, Windows utilities, and custom applications.">
+  <title>reprinted — Independent Software Development</title>
+  <style>
+    :root{color-scheme:dark;--bg:#0d0c12;--panel:#15131d;--panel2:#1b1825;--text:#f4f1fa;--muted:#aaa3b8;--line:#302a3b;--accent:#a78bfa;--accent2:#7c5ce0;--max:1120px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 78% -10%,#30204a 0,transparent 38%),var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+    a{color:inherit;text-decoration:none}a:hover{color:#d7c8ff}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}.nav{display:flex;align-items:center;justify-content:space-between;padding:24px 0;border-bottom:1px solid var(--line)}.brand{font-size:1.3rem;font-weight:800;letter-spacing:-.06em}.brand span{color:var(--accent)}.navlinks{display:flex;gap:24px;color:var(--muted);font-size:.92rem}.hero{padding:100px 0 82px;max-width:850px}.eyebrow{color:#c4b5fd;text-transform:uppercase;letter-spacing:.18em;font-size:.76rem;font-weight:750}.hero h1{font-size:clamp(3rem,8vw,6.2rem);line-height:.99;letter-spacing:-.075em;margin:18px 0 24px}.hero h1 em{font-style:normal;color:var(--accent)}.lead{max-width:660px;color:var(--muted);font-size:1.16rem}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:12px;background:var(--accent);color:#171220;font-weight:750;border:1px solid var(--accent)}.btn:hover{background:#c4b5fd;color:#171220}.btn.secondary{background:transparent;color:var(--text);border-color:var(--line)}.section{padding:68px 0;border-top:1px solid var(--line)}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:26px}.section h2{font-size:clamp(1.8rem,4vw,2.5rem);letter-spacing:-.055em;line-height:1.1;margin:8px 0}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.card{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:18px;overflow:hidden}.cardbody{padding:24px}.shot{width:100%;display:block;aspect-ratio:16/9;object-fit:cover;background:#211c2b;border-bottom:1px solid var(--line)}.tag{display:inline-block;padding:5px 9px;border:1px solid #4a3c64;border-radius:999px;color:#d5c7ff;font-size:.76rem;margin:0 6px 8px 0}.card h3{font-size:1.35rem;margin:8px 0}.card p{color:var(--muted);margin:8px 0 16px}.links{display:flex;flex-wrap:wrap;gap:16px;color:#d6c7ff;font-size:.92rem;font-weight:650}.mini{font-size:.84rem;color:var(--muted)}.service{padding:26px;border:1px solid var(--line);border-radius:16px;background:var(--panel)}.service h3{margin:4px 0 8px}.service p{color:var(--muted);margin:0}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.step{padding:20px;border:1px solid var(--line);border-radius:14px;background:#121019}.num{color:var(--accent);font-weight:800;font-size:.82rem}.contact{background:linear-gradient(120deg,#241b35,#171320);border:1px solid #49375f;border-radius:22px;padding:36px}.contact h2{margin-top:0}.footer{padding:30px 0;color:var(--muted);font-size:.86rem;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    @media(max-width:720px){.nav{align-items:flex-start;gap:14px;flex-direction:column}.navlinks{gap:16px;flex-wrap:wrap}.hero{padding:72px 0 60px}.grid,.steps{grid-template-columns:1fr}.section{padding:52px 0}.sectionhead{display:block}.contact{padding:26px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="#">reprinted<span>.</span></a>
+      <div class="navlinks"><a href="#work">Work</a><a href="#services">Custom development</a><a href="#process">Process</a><a href="#contact">Contact</a></div>
+    </nav>
+    <section class="hero">
+      <div class="eyebrow">Independent software development</div>
+      <h1>Useful software.<br><em>Thoughtfully built.</em></h1>
+      <p class="lead">reprinted creates desktop applications and practical tools with a focus on clean interfaces, reliable behavior, and details that make software feel right.</p>
+      <div class="actions"><a class="btn" href="#work">Explore the work</a><a class="btn secondary" href="#services">Discuss a project</a></div>
+    </section>
+  </header>
+  <main>
+    <section class="section" id="work"><div class="wrap">
+      <div class="sectionhead"><div><div class="eyebrow">Selected work</div><h2>Built, tested, and evolving.</h2></div><p class="muted">A look at current software and experiments.</p></div>
+      <div class="grid">
+        <article class="card">
+          <img class="shot" src="https://raw.githubusercontent.com/reprinted/NOXEL/main/docs/screenshots/v1.3/dashboard.png" alt="NOXEL dashboard screenshot">
+          <div class="cardbody"><span class="tag">Released</span><span class="tag">Open source</span><h3>NOXEL</h3><p>A Windows display and color-control utility with presets, game profiles, monitor tools, and a custom interface.</p><div class="links"><a href="https://github.com/reprinted/NOXEL">Source code ↗</a><a href="https://github.com/reprinted/NOXEL-Releases/releases/latest">Download ↗</a><a href="https://github.com/reprinted/NOXEL#screenshots">Screenshots ↗</a></div></div>
+        </article>
+        <article class="card">
+          <div class="shot" style="display:grid;place-items:center;background:radial-gradient(circle at 50% 30%,#453064,#1b1725 68%);font-size:3rem;font-weight:850;letter-spacing:-.08em">h₂o</div>
+          <div class="cardbody"><span class="tag">In development</span><h3>h2o</h3><p>A Windows network utility focused on connection visibility, diagnostics, and practical troubleshooting.</p><p class="mini">Private development project. Preview details will be added when ready to share.</p></div>
+        </article>
+        <article class="card">
+          <div class="shot" style="display:grid;place-items:center;background:radial-gradient(circle at 50% 30%,#453064,#1b1725 68%);font-size:3rem;font-weight:850;letter-spacing:-.08em">N</div>
+          <div class="cardbody"><span class="tag">In development</span><h3>Nexus</h3><p>A desktop utility project exploring account and workflow management with a broader, customizable experience.</p><p class="mini">Private development project. Details will be published as the project becomes presentable.</p></div>
+        </article>
+        <article class="card"><div class="cardbody"><span class="tag">Available for projects</span><h3>Custom software</h3><p>Have a repetitive task, missing tool, or app idea? I can help scope a small desktop utility or a focused software experience.</p><div class="links"><a href="#contact">Discuss an idea ↗</a></div></div></article>
+      </div>
+    </div></section>
+    <section class="section" id="services"><div class="wrap">
+      <div class="eyebrow">Custom development</div><h2>Software shaped around the problem.</h2><p class="muted" style="max-width:700px">I’m interested in focused projects where a useful, well-designed application can make a workflow simpler. Every project starts with understanding the problem, not promising features before the scope is clear.</p>
+      <div class="grid" style="margin-top:26px">
+        <div class="service"><h3>Windows desktop apps</h3><p>Small utilities, dashboards, configuration tools, and purpose-built desktop software.</p></div>
+        <div class="service"><h3>UI and UX implementation</h3><p>Modern interfaces, app redesigns, navigation, settings experiences, and interaction polish.</p></div>
+        <div class="service"><h3>Workflow automation</h3><p>Tools that reduce repetitive steps and make common tasks easier to manage.</p></div>
+        <div class="service"><h3>Existing app improvements</h3><p>Feature additions, bug fixes, usability improvements, and technical cleanup where the project is a good fit.</p></div>
+      </div>
+    </div></section>
+    <section class="section" id="process"><div class="wrap">
+      <div class="eyebrow">How projects work</div><h2>Clear steps. No guesswork.</h2>
+      <div class="steps" style="margin-top:26px">
+        <div class="step"><div class="num">01 / DISCOVER</div><h3>Understand the need</h3><p class="muted">Discuss the problem, who the app is for, and what a successful result looks like.</p></div>
+        <div class="step"><div class="num">02 / PLAN</div><h3>Define the scope</h3><p class="muted">Agree on the essential features, platform, deliverables, and a realistic timeline before work begins.</p></div>
+        <div class="step"><div class="num">03 / BUILD</div><h3>Develop and refine</h3><p class="muted">Build in stages, share progress, test the result, and prepare handoff documentation.</p></div>
+      </div>
+    </div></section>
+    <section class="section" id="contact"><div class="wrap">
+      <div class="contact"><div class="eyebrow">Have a project in mind?</div><h2>Let’s figure out what needs to be built.</h2><p class="muted">Send a short description of the problem, who will use the app, and what platform you have in mind. I’ll review whether it’s a good fit.</p><div class="actions"><a class="btn" href="https://github.com/reprinted">Contact via GitHub ↗</a><a class="btn secondary" href="https://github.com/reprinted?tab=repositories">View repositories</a></div><p class="mini" style="margin-top:18px">A dedicated project inquiry email will be added here once configured.</p></div>
+    </div></section>
+  </main>
+  <footer class="wrap footer"><span>© 2026 reprinted. Independent software development.</span><span><a href="https://github.com/reprinted">GitHub</a> · <a href="https://t.me/noxelhome">Updates</a></span></footer>
+</body>
+</html>
