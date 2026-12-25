@@ -1,5 +1,5 @@
 {
- "key": "fcf3280",
+ "key": "1ba73840",
  "stars": 21,
  "contributions": 124,
  "repos": 3,
@@ -113,14 +113,18 @@
    {
     "c": 0,
     "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 0,
   "longest": 3
  },
  "pins": [],
